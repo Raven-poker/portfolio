@@ -5,7 +5,7 @@ const APPS = [
     icon: "🃏",
     iconBg: "rgba(83,74,183,0.3)",
     tag: "Game",
-    url: "../poker-cash-game/index.html",
+    url: "https://ravendaniel.onrender.com/#start",
   },
   {
     title: "みんなでダービー",
@@ -13,7 +13,7 @@ const APPS = [
     icon: "🏇",
     iconBg: "rgba(15,110,86,0.3)",
     tag: "Game",
-    url: "#",
+    url: "https://minnade-derby.onrender.com/",
   },
   {
     title: "Bomb Game",
@@ -21,7 +21,7 @@ const APPS = [
     icon: "💣",
     iconBg: "rgba(163,45,45,0.3)",
     tag: "Game",
-    url: "#",
+    url: "https://raven-poker.github.io/bomb-game/",
   },
 ];
 
