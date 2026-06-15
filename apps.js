@@ -1,0 +1,41 @@
+const APPS = [
+  {
+    title: "Poker",
+    desc: "オンラインポーカー対戦アプリ",
+    icon: "🃏",
+    iconBg: "rgba(83,74,183,0.3)",
+    tag: "Game",
+    url: "../poker-cash-game/index.html",
+  },
+  {
+    title: "みんなでダービー",
+    desc: "みんなで楽しむ競馬ゲーム",
+    icon: "🏇",
+    iconBg: "rgba(15,110,86,0.3)",
+    tag: "Game",
+    url: "#",
+  },
+  {
+    title: "Bomb Game",
+    desc: "爆弾解除アクションゲーム",
+    icon: "💣",
+    iconBg: "rgba(163,45,45,0.3)",
+    tag: "Game",
+    url: "#",
+  },
+];
+
+const grid = document.getElementById("app-grid");
+
+APPS.forEach(app => {
+  const a = document.createElement("a");
+  a.className = "app-card";
+  a.href = app.url;
+  a.innerHTML = `
+    <div class="card-icon" style="background:${app.iconBg}">${app.icon}</div>
+    <div class="card-title">${app.title}</div>
+    <div class="card-desc">${app.desc}</div>
+    <span class="card-tag">${app.tag}</span>
+  `;
+  grid.appendChild(a);
+});
