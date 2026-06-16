@@ -23,6 +23,14 @@ const APPS = [
     tag: "Game",
     url: "https://raven-poker.github.io/bomb-game/",
   },
+  {
+    title: "数字かぶるな！",
+    desc: "数字がかぶったら負け！みんなで遊ぶ心理戦ゲーム",
+    icon: "🔢",
+    iconBg: "rgba(15,86,110,0.3)",
+    tag: "Game",
+    url: "https://staircase-game.onrender.com/",
+  },
 ];
 
 const grid = document.getElementById("app-grid");
