@@ -24,6 +24,14 @@ const APPS = [
     url: "https://raven-poker.github.io/bomb-game/",
   },
   {
+    title: "セブンブリッジ",
+    desc: "定番カードゲーム。CPU対戦＆ルームコードでオンライン対戦",
+    icon: "7️⃣",
+    iconBg: "rgba(27,67,50,0.5)",
+    tag: "Game",
+    url: "https://raven-poker.github.io/seven-bridge/",
+  },
+  {
     title: "数字かぶるな！",
     desc: "数字がかぶったら負け！みんなで遊ぶ心理戦ゲーム",
     icon: "🔢",
